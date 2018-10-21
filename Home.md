@@ -1,3 +1,4 @@
 Welcome to the Tango wiki!
 
-- [Schema](schema)
+- [Schema](Schema)
+- [Frontend Routes and Components](Frontend Routes and Components)
