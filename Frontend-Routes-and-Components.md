@@ -11,7 +11,7 @@ The following routes, defined in App, will render components beneath the Navbar 
   - Homepage 
 - /projects
   - ProjectIndexContainer
-  - displays a list of projects that the project manager is overseeing
+  - displays a list of projects that the user/project manager is overseeing
 - /projects/:id
   - ProjectShow
   - displays the visual web of the project
