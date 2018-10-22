@@ -1,6 +1,3 @@
-router = express.Router();
-
-router.route('x')
 
 ## 
 
