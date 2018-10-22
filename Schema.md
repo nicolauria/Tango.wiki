@@ -15,7 +15,8 @@
 
 | Column name | datatype | details |
 | ----------- | ----------- | ---------- |
-| `title` | string | not null, primary key |
+| `id` | integer | not null, primary key |
+| `title` | string | not null|
 | `description` | text | |
 | `managerId` | integer | not null, foreign key, indexed |
 | `idealProjectLength` | integer | not null |
@@ -28,6 +29,7 @@
 
 | Column name | datatype | details |
 | ----------- | ----------- | ---------- |
+| `id` | integer | not null, primary key |
 | `title` | text | not null |
 | `time` | integer | not null |
 | `completed` | boolean | inclusion(true, false), indexed |
@@ -49,6 +51,7 @@ Joins tables are for our understanding as of proposal deadline, this schema will
 
 | Column name | datatype | details |
 | ----------- | ----------- | ---------- |
+| `id` | integer | not null, primary key |
 | `projectId` | integer | not null, indexed, foreign key |
 | `teamMemberId` | integer | not null, indexed, foreign key |
 * `projectId` refers to `id` of project object
@@ -62,6 +65,7 @@ Joins tables are for our understanding as of proposal deadline, this schema will
 
 | Column name | datatype | details |
 | ----------- | ----------- | ---------- |
+| `id` | integer | not null, primary key |
 | `taskId` | integer | not null, indexed, foreign key |
 | `preReqId` | integer | not null, indexed, foreign key |
 * `taskId` refers to `id` of task object
